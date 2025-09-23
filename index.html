@@ -10,6 +10,78 @@
 
   <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
   <style>
+    body {
+      background: hsl(47, 88%, 63%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .card {
+      background: white;
+      padding: 24px;
+      border: 1px solid #111;
+      border-radius: 20px;
+      box-shadow: 10px 10px 0px #111;
+      max-width: 350px;
+      font-family: 'Outfit', sans-serif;
+    }
+    
+    .img-container img{
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .course-content {
+      margin: 24px 0;
+    }
+
+    .category-name {
+      background: hsl(47, 88%, 63%);
+      width: fit-content;
+      padding: 4px 12px;
+      border-radius: 4px;
+      font-weight: bold;
+      font-size: 14px;
+      margin-bottom: 12px;
+    }
+
+    .publish-date {
+      color: #111;
+      font-size: 14px;
+    }
+
+    .course-title {
+      color: #111;
+      font-size: 24px;
+      font-weight: bold;
+      margin: 12px 0;
+    }
+
+    .course-description {
+      color: #6b6b6b;
+      font-size: 16px;
+      line-height: 150%;
+    }
+
+    .author {
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .userpic {
+      width: 32px;
+      height: 32px;
+    }
+
+    .author-name {
+      font-size: 14px;
+      font-weight: bold;
+      margin-left: 12px;
+      align-self: center;
+    }
+
     .attribution { font-size: 11px; text-align: center; }
     .attribution a { color: hsl(228, 45%, 44%); }
   </style>
@@ -20,7 +92,7 @@
       <img src="./assets/images/illustration-article.svg" alt="Illustration Article">
     </div>
     <div class="course-content">
-      <div class="category">Learning</div>
+      <p class="category-name">Learning</p>
       <p class="publish-date">Published 21 Dec 2023</p>
       <h1 class="course-title">HTML & CSS foundations</h1>
       <p class="course-description">These languages are the backbone of every website, defining structure, content, and presentation.</p>
@@ -31,9 +103,9 @@
     </div>
   </section>
   
-  <div class="attribution">
+  <!-- <div class="attribution">
     Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
     Coded by <a href="#">Your Name Here</a>.
-  </div>
+  </div> -->
 </body>
 </html>
